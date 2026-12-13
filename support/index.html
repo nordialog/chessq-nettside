@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hjelp – ChessQ</title>
+  <meta name="description" content="Hjelp og kontakt for ChessQ: vanlige spørsmål om rating, iCloud og oppgavene.">
+  <meta name="theme-color" content="#C56F00">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="../"><span class="icon small"><img src="../logo.svg" alt=""></span>ChessQ</a>
+    <nav>
+      <a href="./" aria-current="page">Hjelp</a>
+      <a href="../personvern/">Personvern</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page">Hjelp</h1>
+    <p>Finner du ikke svaret her? Send en e-post til <a href="mailto:KONTAKT_EPOST">KONTAKT_EPOST</a>, så svarer vi så fort vi kan.</p>
+
+    <h2>Vanlige spørsmål</h2>
+
+    <details>
+      <summary>Hvordan regnes ratingen ut?</summary>
+      <p>ChessQ bruker Glicko-2, det samme systemet som Lichess. Alle starter på 1000. Hver oppgave har sin egen rating, og løser du den, går ratingen din opp; bommer du, går den ned. I starten flytter ratingen seg mye, og etter 20–40 oppgaver finner den nivået ditt.</p>
+    </details>
+
+    <details>
+      <summary>Hvorfor gikk ratingen ned da jeg brukte hint?</summary>
+      <p>Hint og Vis løsning gjør at oppgaven teller som ikke løst. Appen spør deg første gang i hver oppgave, så du ikke gjør det ved et uhell.</p>
+    </details>
+
+    <details>
+      <summary>Teller tiden?</summary>
+      <p>Nei. Det finnes ingen klokke, og hvor lenge du bruker, påvirker aldri ratingen. Du kan legge fra deg telefonen midt i en oppgave og fortsette dagen etter.</p>
+    </details>
+
+    <details>
+      <summary>Hvordan får jeg historikken på både iPhone og Mac?</summary>
+      <p>Logg inn med samme Apple-ID og slå på iCloud på begge enhetene. Da synkes rating, historikk og oppgaven du holder på med. Det kan ta litt tid før endringer dukker opp på den andre enheten.</p>
+    </details>
+
+    <details>
+      <summary>Virker appen uten nett?</summary>
+      <p>Ja. Alle oppgavene ligger i appen. Det du gjør uten nett, synkes neste gang enheten er på nett.</p>
+    </details>
+
+    <details>
+      <summary>Hva betyr nivået øverst til høyre?</summary>
+      <p>Nivået er en morsom trapp som følger ratingen din, fra Nybegynner til Superstormester. Trykk på det for å se hele trappen. Oppgaverating ligger ofte litt over vanlig partirating, så nivået er ikke en ekte sjakktittel.</p>
+    </details>
+
+    <details>
+      <summary>Kan jeg starte på nytt?</summary>
+      <p>Historikken ligger i din private iCloud. Se <a href="../personvern/">personvernsiden</a> for hvordan du sletter den.</p>
+    </details>
+
+    <details>
+      <summary>Hvor kommer oppgavene fra?</summary>
+      <p>Fra Lichess sin åpne oppgavedatabase, som er fri til bruk (CC0). ChessQ har plukket ut rundt 27 000 populære oppgaver fra rating 800 til 2600. Under hver oppgave i Historikk kan du åpne partiet den kommer fra.</p>
+    </details>
+
+    <h2>Kreditering</h2>
+    <p>Oppgaver fra <a href="https://database.lichess.org/">Lichess.org</a> (CC0). Brikkesettet cburnett av Colin M.L. Burnett (BSD). Sjakkregler fra <a href="https://github.com/chesskit-app/chesskit-swift">ChessKit</a> (MIT). Hele lisenstekstene står under Innstillinger › Om ChessQ i appen.</p>
+  </main>
+
+  <footer class="site">
+    <p><a href="../">Forside</a> · <a href="../personvern/">Personvern</a></p>
+  </footer>
+</body>
+</html>
